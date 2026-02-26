@@ -60,7 +60,7 @@
   },
   "dependencies": {
     "@copilotkit/shared": "workspace:*",
-    "@langchain/community": "^0.0.53",
+    "@langchain/community": "^1.1.18",
     "@langchain/core": "^0.3.13",
     "@langchain/langgraph": "^0.2.44",
     "langchain": "^0.3.3",
